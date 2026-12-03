@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+< lang="ha">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SauƙiPay — Sayen Data, Airtime da Biyan Bills</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #0f766e;
+      color: #ffffff;
+      padding: 20px 16px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    header p {
+      margin: 4px 0 0 0;
+      font-size: 14px;
+      color: #ccfbf1;
+    }
+    main {
+      max-width: 720px;
+      margin: 18px auto;
+      padding: 0 14px;
+    }
+    /* Akwatin Wallet / Balance */
+    .wallet-card {
+      background: linear-gradient(135deg, #0f766e, #115e59);
+      color: #ffffff;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.2);
+    }
+    .wallet-label {
+      font-size: 13px;
+      color: #ccfbf1;
+    }
+    .wallet-amount {
+      font-size: 28px;
+      font-weight: bold;
+      margin: 6px 0 14px 0;
+    }
+    .wallet-actions a {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #0f766e;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+      margin-right: 8px;
+    }
+    /* Jerin Ayyuka (Grid) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .service-item {
+      background-color: #ffffff;
+      padding: 16px;
+      border-radius: 10px;
+      text-align: center;
+      text-decoration: none;
+      color: #0f172a;
+      font-weight: bold;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      border-bottom: 4px solid #0f766e;
+    }
+    .service-icon {
+      font-size: 26px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    /* Form na Sayayya */
+    .card {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 18px;
+      color: #0f766e;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 8px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      font-size: 14px;
+      margin: 12px 0 6px 0;
+    }
+    select, input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    button {
+      width: 100%;
+      margin-top: 16px;
+      padding: 12px;
+      background-color: #0f766e;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #115e59;
+    }
+    /* Tarihin Ciniki (History) */
+    .history-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #f1f5f9;
+      padding: 10px 0;
+      font-size: 14px;
+    }
+    .status-ok {
+      color: #15803d;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<>
+
+  <header>
+    <h1>wagansfamily </h1>
+    <p>Siyan Data, Airtime, Biyan Bills da Aika Kuɗi cikin Sauƙi</p>
+  </header>
+
+  <>
+
+    <!-- 1. WALLET / ASUSU -->
+    <section class="wallet-card">
+      <div class="wallet-label">Kuɗin da ke cikin Asusu (Wallet Balance)</div>
+      <div class="wallet-amount">₦15,500.00</div>
+      <div class="wallet-actions">
+        <a href="#siyan-data">+ Saka Kuɗi</a>
+        <a href="#aika-kudi">↗ Aika Kuɗi</a>
+      </div>
+    </section>
+
+    <!-- 2. MANYEN AYYUKA -->
+    <section class="services-grid">
+      <a href="#siyan-data" class="service-item">
+        <span class="service-icon">📶</span>
+        Siyan Data
+      </a>
+      <a href="#siyan-airtime" class="service-item">
+        <span class="service-icon">📞</span>
+        Siyan Airtime
+      </a>
+      <a href="#biyan-bills" class="service-item">
+        <span class="service-icon">💡</span>
+        Biyan Bills (NEPA / TV)
+      </a>
+      <a href="#aika-kudi" class="service-item">
+        <span class="service-icon">🏦</span>
+        Aika Kuɗi (Transfer)
+      </a>
+    </section>
+
+    <!-- 3. SASHE NA SIYAN DATA -->
+    <section id="siyan-data" class="card">
+      <h2>📶 Siyan Data</h2>
+      <form>
+        <label for="network-data">Zaɓi Layi (Network)</label>
+        <select id="network-data">
+          <option>MTN</option>
+          <option>Airtel</option>
+          <option>Glo</option>
+          <option>9mobile</option>
+        </select>
+
+        <label for="data-plan">Zaɓi Tsarin Data (Plan)</label>
+        <select id="data-plan">
+          <option>1GB (Kwanaki 30) — ₦300</option>
+          <option>2GB (Kwanaki 30) — ₦600</option>
+          <option>5GB (Kwanaki 30) — ₦1,500</option>
+          <option>10GB (Kwanaki 30) — ₦3,000</option>
+        </select>
+
+        <label for="phone-data">Lambar Waya</label>
+        <input type="tel" id="phone-data" placeholder="Misali: 08012345678" />
+
+        <button type="button">Sayi Data Yanzu</button>
+      </form>
+    </section>
+
+    <!-- 4. SASHE NA SIYAN AIRTIME -->
+    <section id="siyan-airtime" class="card">
+      <h2>📞 Siyan Airtime (Kati)</h2>
+      <form>
+        <label for="network-airtime">Zaɓi Layi (Network)</label>
+        <select id="network-airtime">
+          <option>MTN</option>
+          <option>Airtel</option>
+          <option>Glo</option>
+          <option>9mobile</option>
+        </select>
+
+        <label for="phone-airtime">Lambar Waya</label>
+        <input type="tel" id="phone-airtime" placeholder="Misali: 08012345678" />
+
+        <label for="amount-airtime">Adadin Kuɗi (₦)</label>
+        <input type="number" id="amount-airtime" placeholder="Misali: 500" />
+
+        <button type="button">Sayi Airtime Yanzu</button>
+      </form>
+    </section>
+
+    <!-- 5. SASHE NA BIYAN BILLS -->
+    <section id="biyan-bills" class="card">
+      <h2>💡 Biyan Bills (Wuta da TV)</h2>
+      <form>
+        <label for="bill-type">Nau'in Biya</label>
+        <select id="bill-type">
+          <option>Wutar Lantarki (Prepaid / Postpaid)</option>
+          <option>DStv</option>
+          <option>GOtv</option>
+          <option>StarTimes</option>
+        </select>
+
+        <label for="meter-no">Lambar Mita ko SmartCard</label>
+        <input type="text" id="meter-no" placeholder="Shigar da lamba" />
+
+        <label for="bill-amount">Adadin Kuɗi (₦)</label>
+        <input type="number" id="bill-amount" placeholder="Misali: 2000" />
+
+        <button type="button">Biya Bill Yanzu</button>
+      </form>
+    </section>
+
+    <!-- 6. AIKA KUƊI (BANK TRANSFER) -->
+    <section id="aika-kudi" class="card">
+      <h2>🏦 Aika Kuɗi zuwa Banki</h2>
+      <form>
+        <label for="bank-name">Zaɓi Banki</label>
+        <select id="bank-name">
+          <option>OPay</option>
+          <option>PalmPay</option>
+          <option>Access Bank</option>
+          <option>First Bank</option>
+          <option>GTBank</option>
+          <option>UBA</option>
+          <option>Zenith Bank</option>
+        </select>
+
+        <label for="acc-number">Lambar Asusu (Account Number)</label>
+        <input type="number" id="acc-number" placeholder="Lambobi 10" />
+
+        <label for="transfer-amount">Adadin Kuɗi (₦)</label>
+        <input type="number" id="transfer-amount" placeholder="Misali: 5000" />
+
+        <button type="button">Tura Kuɗi</button>
+      </form>
+    </section>
+
+    <!-- 7. TARIHIN CINIKI -->
+    < class="card">
+      <h2>📜 Tarihin Ciniki na Kwanan Nan</h2>
+      <div class="history-item">
+        <span>MTN 2GB Data (0803...1234)</span>
+        <span class="status-ok">₦600 • Ya yi</span>
+      </div>
+      <div class="history-item">
+        <span>Airtel Airtime (0802...5678)</span>
+        <span class="status-ok">₦500 • Ya yi</span>
+      </div>
+      < class="history-item">
+        <span>Wutar Lantarki (Prepaid)</span>
+        < class="status-ok">₦3,
